@@ -29,12 +29,19 @@ CONTROLS (VR controllers -> the game's Xbox pad)
   Hold L3 + A                laser line on / 
   
   Aim (1st person)           6DOF: shots go where your right controller points; her weapon sits in her right hand
+
+  Swing right controller melee attack, Hold RT swing right controller Heavy attack
   
   Left grip + left stick     d-pad;  in the game's menus the left stick is the d-pad
   
   Both stick clicks          re-centre (hold = VR settings menu)
   
   Cut-scenes                 the game's camera (any Cinemachine camera that is not one of the play cameras)
+
+Issues
+-
+* Dicey may stop going where you point and disapear
+* In void dark world view issue
 
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
 
