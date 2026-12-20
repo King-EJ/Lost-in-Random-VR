@@ -1,4 +1,4 @@
-LOST IN RANDOM VR  v0.1.15  (BepInEx 6 IL2CPP be.788, OpenXR)
+LOST IN RANDOM VR  (WIP) v0.1.15  (BepInEx 6 IL2CPP be.788, OpenXR)
 
 **GAME IS DRM** remove\bypass to use mod, no information will be shared to remove\bypass
 
@@ -18,7 +18,7 @@ CONTROLS (VR controllers -> the game's Xbox pad)
                              
   3rd person                 the game's camera with the game's normal controls (right stick = camera)
   
-  Your layout (0.1.1)        A = X, B = A, X = B, Y = Y; right grip = LT, right stick up = RB, left trigger = LB,
+  Your layout (0.1.1)        A = X, B = A, X = B, Y = Y; right grip = LT, right stick up = RB,right stick down = B, left trigger = LB,
                              right trigger = RT, left grip = LB;  X + Y = Start, left grip + Y = Back
                              
   **Any button**                 can be changed: VR settings menu > Buttons, or [Controls.Pad] in the config
